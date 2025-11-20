@@ -12,7 +12,7 @@ This 3D visualization provides a comprehensive view of the final registered poin
 
 PointMeanFlow leverages a powerful **Point Swin Transformer** architecture to learn the "average velocity" required to transform a source point cloud (with both spatial and feature attributes) into a target point cloud in a single step. This instance-optimization approach achieves highly accurate, topology-aware matching for complex deformations.
 ## run
-python  main.py --p1_path "/home/nas2/biod/liuyinbo/whuserver/spaVAE-61server/src/data/2DAlignData/MouseBrain/adata_slice0.h5ad" --p2_path "/home/nas2/biod/liuyinbo/whuserver/spaVAE-61server/src/data/2DAlignData/MouseBrain/adata_slice1.h5ad" --epochs 1000 --output_dir ./output/output_ry --device cuda:5 --has_features
+
 
 python  main.py --p1_path "./data/adata_slice0.h5ad" --p2_path "./data/adata_slice1.h5ad" --output_dir ./output/output_ry --device cuda:5 --epoch=1000
 ## Project Structure
